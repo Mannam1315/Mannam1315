@@ -4,7 +4,7 @@
   <img src="https://komarev.com/ghpvc/?username=Mannam1315&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
 </p>
 
-💻 **Python Developer | Data Engineer**
+💻 ****
 ☁️ **AWS | Flask | FastAPI | PySpark | Terraform**
 
 ---
