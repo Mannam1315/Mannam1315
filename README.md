@@ -11,7 +11,7 @@
 
 ## 🚀 About Me
 
-I’m a Software Engineer with 4+ years of experience building scalable backend systems, cloud-native applications, and data pipelines across AWS and Azure.
+I’m a Software Engineer with 7+ years of experience building scalable backend systems, cloud-native applications, and data pipelines across AWS and Azure.
 
 Currently working at State Farm, I focus on developing serverless APIs, event-driven architectures, and automated ETL pipelines. I have hands-on experience designing data platforms, optimizing performance, and delivering reliable production systems.
 
